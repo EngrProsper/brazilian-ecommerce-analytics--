@@ -30,6 +30,7 @@ The dataset consists of multiple CSV files containing information about:
 **Dataset Size:** 100,000+ orders from 2016 to 2018 across multiple Brazilian states
 
 **Files Used:**
+
 - `olist_orders_dataset.csv`
 - `olist_order_items_dataset.csv`
 - `olist_customers_dataset.csv`
@@ -57,35 +58,41 @@ The dataset consists of multiple CSV files containing information about:
 - Maintained referential integrity across related tables
 
 ### 2. **Data Merging**
+
 - Performed sequential left joins to create a unified dataset
 - Merged order items → orders → products → customers
 - Preserved all relevant attributes while avoiding data loss
 
 ### 3. **Missing Value Handling**
+
 - Developed dynamic fill strategy using dictionary-based approach
 - Applied median imputation for numerical columns (robust to outliers)
 - Used mode imputation for categorical columns with 'unknown' fallback
 - Logged total missing values before and after treatment
 
 ### 4. **Feature Engineering**
+
 - Created `total_revenue` aggregation by state
 - Calculated `customer_population` distribution
 - Developed composite `score` metric for product ranking (combined revenue and customer count ranks)
 - Implemented product categorization logic (Cash Cow, Premium, Volume Drivers, Underperformers)
 
 ### 5. **Exploratory Data Analysis**
+
 - **Revenue Analysis:** Aggregated revenue by state, identified top performers
 - **Product Performance:** Ranked categories by combined score, extracted top 7 products
 - **Customer Retention:** Counted unique orders per customer, segmented repeat vs. non-repeat
 - **Geographic Distribution:** Mapped customer populations across Brazilian states
 
 ### 6. **Visualization**
+
 - Created horizontal bar charts with color gradients for revenue visualization
 - Designed dual-axis grouped bar charts for product performance comparison
 - Generated pie charts for customer retention and product category distribution
 - Built interactive choropleth maps using Plotly and GeoJSON data
 
 ### 7. **Automated Reporting**
+
 - Generated multi-sheet Excel workbook with openpyxl
 - Implemented column auto-fitting based on content length
 - Embedded high-resolution charts into worksheets
@@ -111,11 +118,13 @@ The dataset consists of multiple CSV files containing information about:
 Follow these steps to reproduce the entire project in Google Colab:
 
 ### **Step 1: Download the Dataset**
+
 1. Visit the [Olist Brazilian E-Commerce Dataset on Kaggle](https://www.kaggle.com/datasets/olistbr/brazilian-ecommerce)
 2. Click **Download** (requires free Kaggle account)
 3. Extract the ZIP file to obtain individual CSV files
 
 ### **Step 2: Upload Files to Google Drive**
+
 1. Open your Google Drive
 2. Create a new folder named `olist_data` (or any preferred name)
 3. Upload the following CSV files to this folder:
@@ -125,11 +134,13 @@ Follow these steps to reproduce the entire project in Google Colab:
    - `olist_products_dataset.csv`
 
 ### **Step 3: Open Google Colab**
+
 1. Go to [Google Colab](https://colab.research.google.com/)
 2. Create a new notebook: **File → New Notebook**
 3. Upload the provided `.ipynb` notebook file or copy the code cells
 
 ### **Step 4: Mount Google Drive**
+
 Run this code in the first cell:
 ```python
 from google.colab import drive
@@ -139,6 +150,7 @@ Click the generated link and authorize access
 Your Drive will be mounted at /content/drive/My Drive/
 
 ###Step 5: Update File Paths
+
 Modify the file paths in the code to match your Google Drive structure:
 orders = pd.read_csv("/content/drive/My Drive/olist_data/olist_orders_dataset.csv")
 order_items = pd.read_csv("/content/drive/My Drive/olist_data/olist_order_items_dataset.csv")
@@ -154,12 +166,14 @@ Monitor console logs for progress updates
 Review generated visualizations inline
 
 ###Step 8: Download Outputs
+
 Generated files will be automatically downloaded or saved to your Google Drive:
 final_merged_df.csv (cleaned dataset)
 analysis_report.xlsx (Excel report with charts)
 .jpg and .png chart files
 
 ##📁 Repository Structure
+
 brazilian-ecommerce-analysis/
 │
 ├── notebooks/
@@ -183,6 +197,7 @@ brazilian-ecommerce-analysis/
 └── LICENSE                                     # MIT License
 
 ##📈 Results Summary
+
 1. Revenue Analysis by State
 Top Revenue State: São Paulo (SP) generated the highest total revenue
 Total Revenue: $13M+ across all Brazilian states
@@ -204,6 +219,7 @@ Total Customers: 90,000+ unique customers across dataset
 Visualization: Interactive choropleth map shows concentration in coastal regions
 
 ##📸 Sample Visualizations
+
 Revenue Distribution by State
 ![Revenue distribution by state chart](https://github.com/user-attachments/assets/0b286834-6977-490c-ae5a-3c614be02ab5)
 
@@ -217,6 +233,7 @@ Geographic Customer Distribution![geographic customer distribution image](https:
 
 
 ##📦 Final Outputs Generated
+
 final_merged_df.csv - Cleaned and integrated dataset ready for further analysis
 analysis_report.xlsx - Multi-sheet Excel workbook containing:
 Revenue per State table
@@ -242,6 +259,7 @@ Logging - Execution tracking and debugging
 Google Colab - Cloud-based development environment
 
 ##🔮 Future Improvements
+
 [ ] Implement time-series analysis for order trends and seasonality
 [ ] Build predictive models for customer churn and lifetime value (CLV)
 [ ] Add sentiment analysis on product reviews
@@ -253,6 +271,8 @@ Google Colab - Cloud-based development environment
 
 ##contact
 prospermbape@gmail.com 
+
+
 https://github.com/EngrProsper/brazilian-ecommerce-analytics--.git
 
 
