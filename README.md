@@ -205,18 +205,16 @@ Visualization: Interactive choropleth map shows concentration in coastal regions
 
 ##📸 Sample Visualizations
 Revenue Distribution by State
-![1000045722](https://github.com/user-attachments/assets/0b286834-6977-490c-ae5a-3c614be02ab5)
+![Revenue distribution by state chart](https://github.com/user-attachments/assets/0b286834-6977-490c-ae5a-3c614be02ab5)
 
 Customer Retention Analysis
-![1000045720](https://github.com/user-attachments/assets/68dc22ea-2733-49be-84c4-39bd94c63416)
+![customer retention analysis chart](https://github.com/user-attachments/assets/68dc22ea-2733-49be-84c4-39bd94c63416)
 
 Product Performance Dashboard
-![1000045721](https://github.com/user-attachments/assets/13d1103d-f8ed-477b-bc8f-dc367496f358)
+![product performance dashboard chart](https://github.com/user-attachments/assets/13d1103d-f8ed-477b-bc8f-dc367496f358)
 
-Geographic Customer Distribution
-<img width="1000" height="800" alt="1000045283" src="https://github.com/user-attachments/assets/611542f9-2c39-4bd5-9df6-70417be9ed12" />
+Geographic Customer Distribution![geographic customer distribution image](https://github.com/user-attachments/assets/611542f9-2c39-4bd5-9df6-70417be9ed12)
 
-Load image
 
 ##📦 Final Outputs Generated
 final_merged_df.csv - Cleaned and integrated dataset ready for further analysis
@@ -262,12 +260,6 @@ https://github.com/EngrProsper/brazilian-ecommerce-analytics--.git
 ##👤 Author
 Prosper Omoreme Ogheneochuko 
 Data Scientist | Machine Learning Enthusiast
-
-
-
-Load image
-Load image
-Load image
 
 ##📄 License
 This project is licensed under the MIT
